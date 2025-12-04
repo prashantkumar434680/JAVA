@@ -1,0 +1,27 @@
+prashant,1
+END_USER
+prashant,1
+BUDGET:Food:2000.0
+END_USER
+prashant,1
+BUDGET:Food:2000.0
+EXPENSE:Food|1000.0|12/12/2025|Dinner with Balram
+END_USER
+prashant,1
+BUDGET:Food:2000.0
+EXPENSE:Food|1000.0|12/12/2025|Dinner with Balram
+EXPENSE:Food|1000.0|12/12/2025|Drink 
+END_USER
+prashant,1
+BUDGET:Food:2000.0
+EXPENSE:Food|1000.0|12/12/2025|Dinner with Balram
+EXPENSE:Food|1000.0|12/12/2025|Drink 
+EXPENSE:travlling|20000.0|12/12/2025|tour
+END_USER
+prashant,1
+BUDGET:Food:2000.0
+EXPENSE:Food|1000.0|12/12/2025|Dinner with Balram
+EXPENSE:Food|1000.0|12/12/2025|Drink 
+EXPENSE:travlling|20000.0|12/12/2025|tour
+EXPENSE:Food|200.0|12/12/2025|chumeen
+END_USER

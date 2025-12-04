@@ -1,0 +1,32 @@
+prashant,prashant@1234
+END_USER
+prashant,prashant@1234
+END_USER
+prashant,prashant@1234
+EXPENSE:Food,1200.0,09/05/2025,Food with frinds
+END_USER
+prashant,prashant@1234
+EXPENSE:Food,1200.0,09/05/2025,Food with frinds
+EXPENSE:drink,23422.0,09/05/2025,drinks
+END_USER
+prashant,prashant@1234
+EXPENSE:Food,1200.0,09/05/2025,Food with frinds
+EXPENSE:drink,23422.0,09/05/2025,drinks
+END_USER
+prashant,prashant@1234
+EXPENSE:food,2345.0,12/12/2025,food with friends
+END_USER
+prashant,prashant@1234
+BUDGET:food:2400.0
+EXPENSE:food,2345.0,12/12/2025,food with friends
+END_USER
+prashant,prashant@1234
+BUDGET:food:2400.0
+EXPENSE:food,2345.0,12/12/2025,food with friends
+EXPENSE:food,1000.0,12/12/2025,fodd
+END_USER
+balram,3
+END_USER
+balram,3
+EXPENSE:food,20000.0,12/12/2025,food
+END_USER

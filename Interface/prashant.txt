@@ -1,0 +1,2 @@
+This data written using FileOutPutStream40
+99.99
